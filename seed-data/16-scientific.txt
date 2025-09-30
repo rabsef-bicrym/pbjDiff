@@ -1,0 +1,16 @@
+**Abstract:** This document describes the methodology for constructing a peanut butter and jelly sandwich through standard assembly procedures.
+
+**Hypothesis:** Combining bread, peanut butter, and jelly in proper sequence will yield an edible sandwich.
+
+**Materials:** Bread (2 slices), peanut butter (30ml), jelly (22ml), spreading implement.
+
+**Procedure:**
+1. Position bread samples in parallel configuration
+2. Apply peanut butter to Sample A using spreading implement
+3. Apply jelly to Sample B using cleaned spreading implement
+4. Bring samples into contact, spread sides facing interior
+5. Apply measured pressure (approximately 2N) to ensure bonding
+
+**Results:** Successfully constructed sandwich with even distribution of materials.
+
+**Conclusion:** Method is replicable and produces consistent results across trials.

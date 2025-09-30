@@ -1,0 +1,16 @@
+1. Retrieve two slices of bread from bread storage location
+2. Obtain peanut butter jar from pantry
+3. Obtain jelly jar from refrigerator or pantry
+4. Acquire butter knife from utensil drawer
+5. Open peanut butter jar by twisting lid counterclockwise
+6. Insert knife into peanut butter
+7. Extract peanut butter with knife
+8. Apply peanut butter to first bread slice
+9. Wipe knife clean
+10. Open jelly jar by twisting lid counterclockwise
+11. Insert knife into jelly
+12. Extract jelly with knife
+13. Apply jelly to second bread slice
+14. Place first slice on top of second slice with spreads facing each other
+15. Press gently to seal
+16. Sandwich complete

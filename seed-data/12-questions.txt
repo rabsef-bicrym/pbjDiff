@@ -1,0 +1,11 @@
+Do you have bread? Get two slices.
+
+Which slice gets the peanut butter? Pick one.
+
+How much peanut butter do you like? Put that amount on the slice you picked.
+
+What about jelly? Put some on the other slice.
+
+Should they go together now? Yes, press them together with the spreads touching.
+
+Are you hungry? Eat your sandwich!

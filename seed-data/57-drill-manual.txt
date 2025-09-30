@@ -1,0 +1,36 @@
+FIELD MANUAL 3-19.4
+SANDWICH ASSEMBLY - PB&J OPERATIONS
+
+CHAPTER 1: MISSION PLANNING
+
+1-1. PURPOSE
+This manual provides doctrine and tactics for conducting peanut butter and jelly sandwich assembly operations in field and garrison environments.
+
+1-2. SCOPE
+Covers all aspects of PB&J construction from initial bread acquisition through final consumption.
+
+CHAPTER 2: EXECUTION
+
+2-1. PHASE I - PREPARATION
+a. Conduct pre-assembly inspection of all materials
+b. Verify bread count: TWO (2) slices required
+c. Confirm peanut butter and jelly availability
+
+2-2. PHASE II - ASSEMBLY
+a. Position bread slices in parallel formation, spacing 4-6 inches
+b. Open peanut butter container (clockwise rotation for loosening)
+c. Extract peanut butter using spreading implement
+d. Apply to Bread Unit Alpha in even, controlled movements
+e. Sanitize spreading implement
+f. Extract jelly and apply to Bread Unit Bravo
+
+2-3. PHASE III - CONSOLIDATION
+a. Invert Bread Unit Bravo
+b. Align with Bread Unit Alpha
+c. Apply 15-20 Newtons downward pressure
+d. Mission complete
+
+2-4. DEBRIEF
+Document any issues encountered for after-action review.
+
+END OF MANUAL

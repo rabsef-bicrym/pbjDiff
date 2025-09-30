@@ -1,0 +1,24 @@
+QUEST: The Legendary PB&J
+Difficulty: Beginner
+Reward: +50 Satiety, +10 Happiness
+
+Quest Objectives:
+[  ] Acquire Bread Slices (0/2)
+[  ] Obtain Peanut Butter Jar
+[  ] Obtain Jelly Jar
+[  ] Locate Spreading Implement
+[  ] Apply Peanut Butter to Bread Slice A
+[  ] Apply Jelly to Bread Slice B
+[  ] Combine Slices (Spreads must face inward)
+[  ] Consume Sandwich
+
+WARNING: Failure to seal jars properly may result in -20 Freshness debuff for future sandwiches.
+
+TIP: Applying spreads too close to edges increases Messiness stat. Proceed with caution.
+
+BONUS OBJECTIVE: Cut sandwich diagonally for +5 Style points!
+
+Quest giver: Your Hunger
+Time limit: Before hunger reaches critical levels
+
+Accept Quest? [Y/N]

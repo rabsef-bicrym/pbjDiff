@@ -1,0 +1,11 @@
+Optimization: Complete sandwich assembly in under 60 seconds.
+
+Action sequence: Bread extraction (3s) → Parallel jar opening (4s) → PB application (8s) → J application (8s) → Assembly (2s).
+
+Pro tip: Keep jars and bread in same cabinet to reduce movement.
+
+Advanced: Spread PB on both slices first to create moisture barrier, then add jelly to center slice only. Prevents sogginess.
+
+Time-saving variation: Use squeeze bottles instead of jars. Eliminates knife cleaning step.
+
+Batch preparation: Create multiple sandwiches simultaneously using assembly line method. Scale linearly with additional workers.
